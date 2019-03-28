@@ -1,1 +1,1 @@
-Welcome to the github-email wiki! hello world
+Welcome to the github-email wiki!
